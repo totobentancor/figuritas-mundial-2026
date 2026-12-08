@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Figuritas Mundial 2026</title>
+  <link href="./img/utnLogo.png" rel="icon" type="image/png" />
+  <link rel="stylesheet" href="./css/styles.css" />
+
+   <script src="./js/manejadora.js"></script>
+</head>
+<body>
+  <div id="spinner" class="d-none" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); display: flex; justify-content: center; align-items: center; z-index: 9999;">
+  <div style="color: white; font-size: 1.5rem; font-weight: bold;">Cargando...</div>
+  </div>
+  <main class="contenedor-principal">
+
+    <!-- SECTOR IZQUIERDO -->
+    <section class="panel-listado">
+
+      <header class="titulo-panel">
+        <h1>Figuritas Mundial 2026</h1>
+      </header>
+
+      <h3>Thomas Bentancor</h3>
+
+      <!-- PAGINACIÓN -->
+      <section class="paginacion">
+      </section>
+
+      <!-- LISTADO DINÁMICO -->
+      <section id="contenedorFiguritas" class="contenedor-figuritas">
+
+
+      </section>
+
+    </section>
+
+
+    <!-- SECTOR DERECHO -->
+    <section class="panel-card">
+
+      <!-- CARD ESTILO FIGURITA -->
+      <article class="figurita-card">
+
+        <!-- CABECERA -->
+        <header class="figurita-header">
+          <span class="figurita-numero">#001</span>
+          <span class="figurita-evento">WORLD CUP 2026</span>
+        </header>
+
+        <!-- IMAGEN -->
+        <section class="figurita-imagen-container">
+          <img
+            id="previewImagen"
+            src="./img/copa.jpg"
+            title="imagen previa"
+            class="figurita-imagen"
+          />
+        </section>
+
+        <!-- DATOS -->
+        <section class="figurita-info">
+
+          <label>
+            Nombre
+            <input
+              type="text"
+              id="txtNombre"
+              placeholder="Nombre del jugador"
+            />
+            <span id="error-txtNombre" class="mensaje-error"></span>
+          </label>
+
+          <label>
+            País
+            <select id="selectPais" >
+              <option value="---">Seleccionar país</option>
+              <option value="Argentina">Argentina</option>
+              <option value="Brasil">Brasil</option>
+              <option value="Francia">Francia</option>
+              <option value="Alemania">Alemania</option>
+              <option value="España">España</option>
+              <option value="Inglaterra">Inglaterra</option>
+              <option value="Italia">Italia</option>
+              <option value="Portugal">Portugal</option>
+              <option value="Uruguay">Uruguay</option>
+            </select>
+            <span id="error-selectPais" class="mensaje-error"></span>
+          </label>
+
+          <label>
+            Precio
+            <input
+              type="number"
+              id="txtPrecio"
+              placeholder="Precio"
+            />
+            <span id="error-txtPrecio" class="mensaje-error"></span>
+          </label>
+
+          <label>
+            Imagen
+            <input
+              type="file"
+              id="fileImagen"
+            />
+            <span id="error-fileImagen" class="mensaje-error"></span>
+          </label>
+
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="figurita-footer">
+          <button id="btnGuardar">Guardar</button>
+          <button id="btnModificar">Modificar</button>
+          <button id="btnEliminar">Eliminar</button>
+
+          <button id="btnLimpiar">Limpiar</button>
+          <button id="btnFiltros">Filtrar</button>
+          <button id="btnPromedio">Promedio</button>
+        </footer>
+
+      </article>
+
+    </section>
+
+  </main>
+  
+</body>
+</html>
